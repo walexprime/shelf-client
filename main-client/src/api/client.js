@@ -3,7 +3,7 @@ import { queryClient } from "../queryClient";
 
 export const api = axios.create({
     baseURL: import.meta.env.VITE_API_URL ?? 'http://localhost:4000',
-    timeout: 30_000, // was 50000: allows for a cold statrt on frre hosting
+    timeout: 30_000, // was 50000: allows for a cold stat on free hosting
     withCredentials: true, 
 })
 
