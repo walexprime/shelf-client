@@ -5,14 +5,14 @@ import Layout from './components/Layout'
 import LoginPage from './pages/LoginPage'
 import RegisterPage from './pages/RegisterPage'
 import HomePage from './pages/HomePage'
-import ShelfPage from './pages/ShelfPage'
-import AddBookPage from './pages/AddBookPage'
+import ShelfPage from './pages/Shelfpage'
+import AddBookPage from './pages/Addbookpage'
 import EditBookPage from './pages/EditBookPage'
-import SearchPage from './pages/SearchPage'
+import SearchPage from './pages/Searchpage'
 import BookDetailPage from './pages/BookDetailPage'
 import ListsPage from './pages/ListsPage'
 import ListDetailPage from './pages/ListDetailPage'
-import NotFoundPage from './pages/NotFoundPage'
+import NotFoundPage from './pages/NotFoundpage'
 
 function App() {
   return (
