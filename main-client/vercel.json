@@ -1,0 +1,12 @@
+{
+    "rewrite": [
+        {
+            "source": "/api:path*",
+            "destination":"https://shelf-api-dggj.onrender.com"
+        },
+        {
+            "source":"/{.*}",
+            "destination":  "/index.html"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+@import "tailwindcss";
+/* Dark:theme: remap the gray  {light becomes dark and vice Versa */
+.dark {
+    color-scheme: dark;
+    --color-gray-50: #111827;
+     --color-gray-100: #1f2937;
+     --color-gray-200: #374151;
+     --color-gray-300: #4b5563;
+     --color-gray-400: #9ca3af;
+     --color-gray-500: #9ca3af;
+     --color-gray-600: #d1d5db;
+     --color-gray-700: #e5e7eb;
+     --color-gray-800: #f3f4f6;
+     --color-gray-900: #f9fafb;
+    
+}
+
+/* white also sed for text on indigo buttons, so we can't remap the variable. override only the background untilty */
+
+.dark .bg-white {
+    background-color: #1f2937;
+}
