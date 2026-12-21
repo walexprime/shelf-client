@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { FaBookOpen } from 'react-icons/fa'
-import FormField from '../components/FormField'
+import FormField from '../components/Formfield'
 import { useRegister } from '../queries/auth'
 import { getErrorMessage } from '../api/errors'
 

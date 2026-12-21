@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { FaPlus } from "react-icons/fa";
-import FormField from "./FormField";
+import FormField from "./Formfield";
 import { genres, statusOptions } from "../constants";
 
 const emptyForm = {
