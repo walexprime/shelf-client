@@ -1,4 +1,4 @@
-import { Navigate, Outlet, useLocation } from 'react-router'
+import { Link, Navigate, Outlet, useLocation } from 'react-router'
 import { useMe } from '../queries/auth'
 import { getErrorMessage } from '../api/errors'
 
@@ -22,6 +22,12 @@ function RequireAuth() {
         >
           Try again
         </button>
+        <Link
+          to="/login"
+          className="text-sm text-indigo-600 hover:underline"
+        >
+          Go to login page
+        </Link>
       </div>
     )
   }
